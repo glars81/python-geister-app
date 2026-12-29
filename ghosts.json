@@ -1,0 +1,22 @@
+[
+    {
+        "typ": "Geist",
+        "name": "Casper",
+        "groesse": 10
+    },
+    {
+        "typ": "Schleimgeist",
+        "name": "Slimey",
+        "groesse": 10
+    },
+    {
+        "typ": "Kannibalengeist",
+        "name": "Kanny",
+        "groesse": 15
+    },
+    {
+        "typ": "Geisterjunge",
+        "name": "Caper02",
+        "groesse": 20
+    }
+]
